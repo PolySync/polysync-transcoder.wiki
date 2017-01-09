@@ -1,1 +1,2 @@
-Welcome to the polysync-transcoder wiki!
+### - [[Install|install]]
+
