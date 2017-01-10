@@ -42,6 +42,7 @@ cd boost_1_63_0
 ./b2 -j4 link=shared cxxflags="-std=c++11 -stdlib=libstdc++"
 ... wait ...
 sudo ./b2 install
+... wait some more...
 
 ```
 and boost should appear in /usr/local, waiting to be found by CMake's FindBoost feature.
