@@ -81,7 +81,7 @@ and `/usr/local/bin/mettle` should appear along with `/usr/local/include/mettle`
 cd
 
 git clone https://github.com/PolySync/polysync-transcoder.git
-mkdir polysync-transcode/build
+mkdir polysync-transcoder/build
 cd polysync-transcoder/build
 CXX=clang++ cmake ..
 
