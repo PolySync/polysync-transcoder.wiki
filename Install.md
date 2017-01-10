@@ -3,8 +3,9 @@ the dependencies can be satisfied.
 
 # Dependencies
 
+CMake is used by polysync-transcode, the others are needed to build and install Mettle.
 ```bash
-sudo apt-get install make cmake easy_install patchelf python-setuptools
+sudo apt-get install cmake easy_install patchelf python-setuptools
 ```
 
 ### Compiler
@@ -26,7 +27,7 @@ Ubuntu 16.10:
 Both Hana and DLL are in the default boost package.
 
 ```bash
-sudo apt-get install --yes libboost-dev
+sudo apt-get install libboost-dev
 ```
 
 Ubuntu 16.04:
@@ -43,7 +44,7 @@ wget https://sourceforge.net/projects/boost/files/boost/1.63.0/boost_1_63_0.tar.
 tar xvzf boost_1_63_0.tar.gz
 cd boost_1_63_0
 ./bootstrap.sh --with-toolset=clang
-./b2 -j4 link=shared cxxflags="-std=c++11 -stdlib=libstdc++"
+./b2 -j2 cxxflags="-std=c++11"
 ... wait ...
 sudo ./b2 install
 ... wait some more...
