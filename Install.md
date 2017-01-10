@@ -11,7 +11,7 @@ Hana requires an up to date C++14 compiler, which include Clang >= 3.5.0 and GCC
 
 [Boost](http://www.boost.org)
 
-### Ubuntu 16.10
+* Ubuntu 16.10
 
 GCC and Clang are both new enough on 16.10 by default.
 Ubuntu 16.10 and newer have both Hana and DLL in the default boost package.
@@ -20,7 +20,7 @@ Ubuntu 16.10 and newer have both Hana and DLL in the default boost package.
 sudo apt-get install --yes clang libboost-dev
 ```
 
-### Ubuntu 16.04
+* Ubuntu 16.04
 
 The default version of gcc (5.4) is too old to compile Hana, but the default Clang (3.8) works fine.
 ```bash
