@@ -56,10 +56,8 @@ than Hana so the clang >= 3.5 or gcc >= 6.0 installed prior to Boost is already 
 Mettle has it's own dependencies, which we also show.
 
 ```bash
-sudo apt-get install --yes python3-pip ninja
+sudo apt-get install python3-pip
 pip install bfg9000
-git clone https://github.com/jimporter/bencode.hpp.git
-sudo cp bencode.hpp/include/bencode.hpp /usr/local/include 
 git clone https://github.com/jimporter/mettle.git
 cd mettle/
 scripts/vendorize_bencode.py
