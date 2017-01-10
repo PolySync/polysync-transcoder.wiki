@@ -5,7 +5,7 @@ the dependencies can be satisfied.
 
 CMake is used by polysync-transcode, the others are needed to build and install Mettle.
 ```bash
-sudo apt-get install cmake easy_install patchelf python-setuptools
+sudo apt-get install cmake patchelf python-setuptools
 ```
 
 ### Compiler
