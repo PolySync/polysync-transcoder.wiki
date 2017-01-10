@@ -3,6 +3,10 @@ the dependencies can be satisfied.
 
 # Dependencies
 
+```bash
+sudo apt-get install cmake
+```
+
 ### Compiler
 
 Boost dependencies include both Hana and DLL; both of which appeared first in
@@ -57,20 +61,28 @@ than Hana so the clang >= 3.5 or gcc >= 6.0 installed prior to Boost is already 
 Mettle has it's own dependencies, which we also show.
 
 ```bash
-sudo apt-get install python3-pip
-pip install bfg9000
+sudo apt-get install python-setuptools
+sudo easy_install bfg9000
+sudo apt-get install patchelf
 git clone https://github.com/jimporter/mettle.git
 cd mettle/
 scripts/vendorize_bencode.py
-pip install bfg9000
 9k build
 cd build
 make
 sudo make install
 ```
 
-# Build
+and `/usr/local/bin/mettle` should appear along with `/usr/local/include/mettle`.
+
+# Build polysync-transcode
 
 ```bash
-git clone git@github.com:PolySync/polysync-transcoder.git
+cd
+
+git clone https://github.com/PolySync/polysync-transcoder.git
+mkdir polysync-transcode/build
+cd polysync-transcoder/build
+CXX=clang++ cmake ..
+
 ```
