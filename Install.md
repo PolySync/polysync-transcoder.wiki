@@ -3,37 +3,36 @@ the dependencies can be satisfied.
 
 # Dependencies
 
+### Compiler
+
 Boost dependencies include both Hana and DLL; both of which appeared first in
 Boost-1.61.  
 Hana requires an up to date C++14 compiler, which include Clang >= 3.5.0 and GCC >=6.0.0.
+GCC and Clang are both new enough on 16.10 by default.  On 16.04, the default version of gcc (5.4) is too old to compile Hana, but the default Clang (3.8) works fine.
 
-## Boost
+Using clang on either 16.10 or 16.04:
+```bash
+sudo apt-get install --yes clang
+```
 
-[Boost](http://www.boost.org)
+## [Boost](http://www.boost.org)
 
 Ubuntu 16.10:
 
-GCC and Clang are both new enough on 16.10 by default.
-Ubuntu 16.10 and newer have both Hana and DLL in the default boost package.
+Both Hana and DLL are in the default boost package.
 
 ```bash
-sudo apt-get install --yes clang libboost-dev
+sudo apt-get install --yes libboost-dev
 ```
 
 Ubuntu 16.04:
 
-The default version of gcc (5.4) is too old to compile Hana, but the default Clang (3.8) works fine.
-```bash
-sudo apt-get install --yes clang 
-```
-
-The default version of boost on 16.04 is also too old, so a newer version must
+The default version of boost on 16.04 is too old, so a newer version must
 be installed.  Here, we show how this may be done from source.  Because the
 transcoder uses dynamically loaded plugins, boost must be dynamically linked,
 so if you get fancier with the build here do not also disable the dynamic libraries.
 Following
 `http://www.boost.org/doc/libs/1_63_0/more/getting_started/unix-variants.html`:
-
 
 ```bash
 wget https://sourceforge.net/projects/boost/files/boost/1.63.0/boost_1_63_0.tar.gz
