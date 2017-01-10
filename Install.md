@@ -1,2 +1,78 @@
-install
+Polysync-transcode is developed on Ubuntu 16.04.  It probably works on most Posix systems where 
+the dependencies can be satisfied.
 
+# Dependencies
+
+Boost dependencies include both Hana and DLL; both of which appeared first in
+Boost-1.61.  
+Hana requires an up to date C++14 compiler, which include Clang >= 3.5.0 and GCC >=6.0.0.
+
+## Boost
+
+[Boost](http://www.boost.org)
+
+### Ubuntu 16.10
+
+GCC and Clang are both new enough on 16.10 by default.
+Ubuntu 16.10 and newer have both Hana and DLL in the default boost package.
+
+```bash
+sudo apt-get install --yes clang libboost-dev
+```
+
+### Ubuntu 16.04
+
+The default version of gcc (5.4) is too old to compile Hana, but the default Clang (3.8) works fine.
+```bash
+sudo apt-get install --yes clang 
+```
+
+The default version of boost on 16.04 is also too old, so a newer version must
+be installed.  Here, we show how this may be done from source.  Because the
+transcoder uses dynamically loaded plugins, boost must be dynamically linked,
+so if you get fancier with the build here do not also disable the dynamic libraries.
+Following
+`http://www.boost.org/doc/libs/1_63_0/more/getting_started/unix-variants.html`:
+
+
+```bash
+wget https://sourceforge.net/projects/boost/files/boost/1.63.0/boost_1_63_0.tar.gz
+tar xvzf boost_1_63_0.tar.gz
+cd boost_1_63_0
+./bootstrap.sh --with-toolset=clang
+./b2 -j4 link=shared cxxflags="-std=c++11 -stdlib=libstdc++"
+... wait ...
+sudo ./b2 install
+
+```
+and boost should appear in /usr/local, waiting to be found by CMake's FindBoost feature.
+
+## Mettle
+
+If you want to compile and run the unit tests, you must install the
+[Mettle](https://jimporter.github.io/mettle) unit test framework.
+
+Mettle also has strict requirements on C++14 compliance, but they are weaker
+than Hana so the clang >= 3.5 or gcc >= 6.0 installed prior to Boost is already sufficient.
+Mettle has it's own dependencies, which we also show.
+
+```bash
+sudo apt-get install --yes python3-pip ninja
+pip install bfg9000
+git clone https://github.com/jimporter/bencode.hpp.git
+sudo cp bencode.hpp/include/bencode.hpp /usr/local/include 
+git clone https://github.com/jimporter/mettle.git
+cd mettle/
+scripts/vendorize_bencode.py
+pip install bfg9000
+9k build
+cd build
+make
+sudo make install
+```
+
+# Build
+
+```bash
+git clone git@github.com:PolySync/polysync-transcoder.git
+```
