@@ -83,5 +83,6 @@ git clone https://github.com/PolySync/polysync-transcoder.git
 mkdir polysync-transcoder/build
 cd polysync-transcoder/build
 CXX=clang++ cmake ..
-
+make -j4
+make install
 ```
