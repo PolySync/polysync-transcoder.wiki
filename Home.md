@@ -5,16 +5,20 @@ The application `polysync-transcode` converts the binary PolySync logfile (`plog
 The Transcoder consists of several components:
 
 * Command line tool `polysync-transcode`, inspired by the industry standard HDF5 workflow including `h5ls` and `h5dump`  
-  * By default this installs to `/usr/local/bin/polysync-transcode`
+  * Installed to `/usr/local/bin/polysync-transcode`
 * Set of output plugins tailored to a specific external format like `plog`
   * **Coming soon:** plugins to convert to HDF5 and rosbag    
-  * By default plugins are installed in `/usr/local/lib/polysync-transcoder/plugin/`
+  * Installed to `/usr/local/lib/polysync-transcoder/plugin/`
 * Set of data model descriptions that describe the layout of arbitrary binary blobs
   * A TOML data model description must be written that describes the sensor protocol
-  * The library of existing data model descriptions lives in `/usr/local/share/polysync-transcoder/`
+  * The library of existing data model descriptions is installed to `/usr/local/share/polysync-transcoder/`
 * C++14 library to write custom data science tools
-  * By default this resource is installed in `/usr/local/include/polysync/' and '/usr/local/lib/libtranscode.so`
+  * By default the resources are located in `/usr/local/include/polysync/' and '/usr/local/lib/libtranscode.so`
 * **Coming soon:** Python binding extension to write applications that can easily encode and decode `plogs`
+
+
+While this Transcoder tool is open source, [PolySync](polysync.io) is licensed software. [Contact us at PolySync](https://help.polysync.io/trial-request/) to inquire about a license.  
+
 
 ## Installation
 
