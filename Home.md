@@ -13,7 +13,7 @@ The Transcoder consists of several components:
   * A TOML data model description must be written that describes the sensor protocol
   * The library of existing data model descriptions is installed to `/usr/local/share/polysync-transcoder/`
 * C++14 library to write custom data science tools
-  * By default the resources are located in `/usr/local/include/polysync/' and '/usr/local/lib/libtranscode.so`
+  * By default the resources are located in `/usr/local/include/polysync/` and `/usr/local/lib/libtranscode.so`
 * **Coming soon:** Python binding extension to write applications that can easily encode and decode `plogs`
 
 
