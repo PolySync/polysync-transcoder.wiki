@@ -62,6 +62,7 @@ than Hana so the clang >= 3.5 or gcc >= 6.0 installed prior to Boost is already 
 Mettle has it's own dependencies, which we also show.
 
 ```bash
+cd
 sudo easy_install bfg9000
 git clone https://github.com/jimporter/mettle.git
 cd mettle/
@@ -78,11 +79,10 @@ and `/usr/local/bin/mettle` should appear along with `/usr/local/include/mettle`
 
 ```bash
 cd
-
 git clone https://github.com/PolySync/polysync-transcoder.git
 mkdir polysync-transcoder/build
 cd polysync-transcoder/build
-CXX=clang++ cmake ..
+CXX=clang++ cmake -DCMAKE_INSTALL_PREFIX=/usr/local ..
 make -j4
 make install
 ```
