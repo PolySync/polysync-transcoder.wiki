@@ -32,7 +32,7 @@ The most useful application of the transcoder is to explore and query `plog` fil
 
 ## Write TOML models
 
-The plog decoder can interpret arbitrary binary blobs stored in standard PolySync message types like  ps_byte_array_msg` and `ps_can_frame_msg`.  The data models are described using TOML. 
+The plog decoder can interpret arbitrary binary blobs stored in standard PolySync message types like  `ps_byte_array_msg` and `ps_can_frame_msg`.  The data models are described using TOML. 
 
 [[TOML Modeling Tutorial|Descriptions]]
 
