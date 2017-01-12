@@ -1,9 +1,9 @@
 # Command Line Tool: Part I
 
-Suppose you have a PLog file `ibeo.25.plog` fresh from your latest drive, and
+Polysync-transcode ships with plog example files in features/artifacts.  To work this tutorial, one may either copy those resources to the current working directory, change into features/artifacts, or fully specify the path name.  The tutorial assumes you have the files in the current directory somehow.
+Suppose that the PLog file `ibeo.25.plog` is fresh from your latest drive, and
 you need to find out what it contains.  The transcoder gives you some
-exploratory options.  (For practice, you can find the file `ibeo.25.plog` in the
-transcoder distribution among the testing artifacts.)
+exploratory options.
 
 ## Identify the contents of a PLog
 
