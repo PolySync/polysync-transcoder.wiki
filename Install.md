@@ -84,5 +84,5 @@ mkdir polysync-transcoder/build
 cd polysync-transcoder/build
 CXX=clang++ cmake -DCMAKE_INSTALL_PREFIX=/usr/local ..
 make -j4
-make install
+sudo make install
 ```
