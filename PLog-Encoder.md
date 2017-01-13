@@ -10,8 +10,8 @@ PLog file from a larger one.
 
 ~~~
 ➜  polysync-transcode ibeo.25.plog --slice :2 plog -o ibeo.2.plog
-➜  polysync-transcode ibeo.2.plog --type log_record
-log_record x2
+➜  polysync-transcode ibeo.2.plog --type ps_log_record
+ps_log_record x2
 ~~~
 The first command created a new file `ibeo.2.plog` that contains a duplicate of
 the header ps_log_header from ibeo.25.plog, plus its first two records.  This
