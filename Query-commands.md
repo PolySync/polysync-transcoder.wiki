@@ -65,9 +65,8 @@ ibeo.header {
     time: uint64
 } x25
 ~~~
-Much better.  Furthermore, `--type` is a composing argument so these two equivalent commands show two models:
+Much better.  Furthermore, `--type` is a composing argument, so two models are accepted as well:
 ~~~
-➜  polysync-transcode ibeo.25.plog --detail --type ibeo.header ps_byte_array_msg
 ➜  polysync-transcode ibeo.25.plog --detail --type ibeo.header --type ps_byte_array_msg
 ibeo.header {
     magic: uint32
