@@ -29,9 +29,8 @@ binary equality.
 
 # Model Diagnostics
 
-The Transcoder privides valuable introspection tools to create and diagnose
+The polysync-transcode provides valuable introspection tools to create and diagnose
 sensor data models.
-
 
 ~~~
 ➜  polysync-transcode ibeo.25.plog --slice 2 dump
