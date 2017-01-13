@@ -1,6 +1,6 @@
 # Command Line Tool: Part I
 
-Polysync-transcode ships with plog example files in features/artifacts.  To work this tutorial, one may either copy those resources to the current working directory, change into features/artifacts, or fully specify the path name.  The tutorial assumes you have the files in the current directory somehow.
+Polysync-transcode ships with plog example files in `artifacts/`.  To work this tutorial, one may either copy those resources to the current working directory, change into `artifacts/`, or fully specify the path name.  The tutorial assumes you have the files in the current directory somehow.
 Suppose that the PLog file `ibeo.25.plog` is fresh from your latest drive, and
 you need to find out what it contains.  The transcoder gives you some
 exploratory options.
@@ -9,7 +9,7 @@ exploratory options.
 
 ### Count the instances of each datatype:
 ~~~
-➜ cd polysync-transcode/features/artifacts
+➜ cd polysync-transcode/artifacts
 ➜ polysync-transcode ibeo.25.plog
 ibeo.header x25
 ibeo.resolution_info x8
