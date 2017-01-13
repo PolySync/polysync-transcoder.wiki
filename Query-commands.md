@@ -9,6 +9,7 @@ exploratory options.
 
 ### Count the instances of each datatype:
 ~~~
+➜ cd polysync-transcode/features/artifacts
 ➜ polysync-transcode ibeo.25.plog
 ibeo.header x25
 ibeo.resolution_info x8
