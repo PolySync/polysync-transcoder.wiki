@@ -29,7 +29,7 @@ binary equality.
 
 # Model Diagnostics
 
-The polysync-transcode provides valuable introspection tools to create and diagnose
+Polysync-transcode provides valuable introspection tools to create and diagnose
 sensor data models.
 
 ~~~
