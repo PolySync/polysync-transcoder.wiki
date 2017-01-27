@@ -1,14 +1,17 @@
 # Describing a Data Model
 
 Sensors typically create a binary blob that is sensor data serialized as a mix
-of data types.  PolySync writes these blobs, unmodified, as PLog payloads
+of data types.  PolySync writes these blobs, unmodified, as plog payloads
 inside of `ps_byte_array_msg`, `ps_can_frame_msg`, `ps_image_data_msg`, and
 others.  The job of the transcoder is to decode these blobs into meaningful
 numbers in a generic, flexible way, and possibly write them back out in a more
-useful format.  Think of the TOML library as a uniform way to model every
+useful format.  
+
+Think of the TOML library as a uniform way to model every
 message type from any sensor supported by PolySync, encapsulated all the
-special domain knowledge of each sensor and it's programming manual.  In
-addition to using a PolySync provided library of models, other TOML models may
+special domain knowledge of each sensor and it's programming manual.  
+
+In addition to using a PolySync provided library of models, other TOML models may
 be easily written and modified in the field by users.  This matters when the
 sensor is proprietary, or if the user just wants the description immediately,
 rather than wait for PolySync or some other third party to write the model.
