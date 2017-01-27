@@ -1,4 +1,4 @@
-# PLog Encoding
+# Encoding `plog` Files
 
 The first actual transcoding example will write the data back out to another
 PLog file.  This is useful in combination with filters, because one truncate a
